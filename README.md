@@ -1,6 +1,7 @@
 ﻿# Brain Tumor Segmentation using SwinUNETR and Gradio
 
-![Alt text](images/Banner.png)
+![Alt text](images/interface_1.png)
+![Alt text](images/interface_2.png)
 
 This project implements brain tumor segmentation using SwinUNETR for the BraTS 2021 dataset, with training scripts and a Gradio interface for visualization.
 
